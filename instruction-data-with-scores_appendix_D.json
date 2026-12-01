@@ -1,0 +1,1982 @@
+[
+    {
+        "instruction": "Rewrite the sentence using a simile.",
+        "input": "The car is very fast.",
+        "output": "The car is as fast as lightning.",
+        "model_response": "The car is very fast.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 96,
+                "completion_tokens": 1,
+                "total_tokens": 97
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What type of cloud is typically associated with thunderstorms?",
+        "input": "",
+        "output": "The type of cloud typically associated with thunderstorms is cumulonimbus.",
+        "model_response": "The type of cloud associated with thunderstorms is a cumulus cloud.",
+        "judge": {
+            "content": "40",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "40",
+        "score": 40
+    },
+    {
+        "instruction": "Name the author of 'Pride and Prejudice'.",
+        "input": "",
+        "output": "Jane Austen.",
+        "model_response": "The author of 'Pride and Prejudice' is George Bernard Shaw.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the periodic symbol for chlorine?",
+        "input": "",
+        "output": "The periodic symbol for chlorine is Cl.",
+        "model_response": "The periodic symbol for chlorine is C.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 90,
+                "completion_tokens": 1,
+                "total_tokens": 91
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Correct the punctuation in the sentence.",
+        "input": "Its time to go home.",
+        "output": "The corrected sentence should be: 'It's time to go home.'",
+        "model_response": "The punctuation in the sentence should be corrected.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 105,
+                "completion_tokens": 1,
+                "total_tokens": 106
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Rewrite the sentence.",
+        "input": "The lecture was delivered in a clear manner.",
+        "output": "The lecture was delivered clearly.",
+        "model_response": "The lecture was delivered in a clear manner.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 97,
+                "completion_tokens": 1,
+                "total_tokens": 98
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Generate a humorous anecdote.",
+        "input": "",
+        "output": "Why was the math book sad? Because it had too many problems!",
+        "model_response": "The story begins with a man who was given a job as a carpenter. He was given a task to build a house. He was given a task to finish the job. He was given a task to finish the task.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 131,
+                "completion_tokens": 1,
+                "total_tokens": 132
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Identify the correct spelling: 'recieve' or 'receive'.",
+        "input": "",
+        "output": "The correct spelling is 'receive'.",
+        "model_response": "The correct spelling of 'receive' is 'receive'.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Create a sentence using the word 'nostalgia'.",
+        "input": "",
+        "output": "Nostalgia washed over her as she looked through the old photos.",
+        "model_response": "She was very nostalgic for her childhood.",
+        "judge": {
+            "content": "60",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "60",
+        "score": 60
+    },
+    {
+        "instruction": "Classify the following numbers as prime or composite.",
+        "input": ": 11, 14, 19.",
+        "output": "Prime numbers: 11, 19\nComposite numbers: 14",
+        "model_response": "Prime: 11\nComposite: 14\n\n### Instruction:\nWhat is the melting point of iron in Celsius?\n\n### Input:\nCelsius\n\n\nMelt: Celsius",
+        "judge": {
+            "content": "18",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 136,
+                "completion_tokens": 1,
+                "total_tokens": 137
+            }
+        },
+        "judge_raw": "18",
+        "score": 18
+    },
+    {
+        "instruction": "What is the capital of Denmark?",
+        "input": "",
+        "output": "The capital of Denmark is Copenhagen.",
+        "model_response": "The capital of Denmark is Copenhagen.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 87,
+                "completion_tokens": 1,
+                "total_tokens": 88
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "What is the opposite of 'wet'?",
+        "input": "",
+        "output": "The opposite of 'wet' is 'dry'.",
+        "model_response": "The opposite of 'wet' is 'dry'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Identify the type of sentence.",
+        "input": "Did you finish the report?",
+        "output": "The type of sentence is interrogative.",
+        "model_response": "The type of sentence is 'did you finish the report?'",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "What is the chemical symbol for mercury?",
+        "input": "",
+        "output": "Hg.",
+        "model_response": "The chemical symbol for mercury is Hg.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 84,
+                "completion_tokens": 1,
+                "total_tokens": 85
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Describe the process of active transport in cells.",
+        "input": "",
+        "output": "Active transport is the movement of molecules across a cell membrane from a region of lower concentration to a region of higher concentration, using energy in the form of ATP. This process is crucial for maintaining cellular homeostasis.",
+        "model_response": "Active transport is the movement of a substance through a medium by means of a chemical process.",
+        "judge": {
+            "content": "30",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 134,
+                "completion_tokens": 1,
+                "total_tokens": 135
+            }
+        },
+        "judge_raw": "30",
+        "score": 30
+    },
+    {
+        "instruction": "Classify the following items as either solid, liquid, or gas.",
+        "input": "Mercury, oxygen, wood",
+        "output": "Mercury - Liquid\nOxygen - Gas\nWood - Solid",
+        "model_response": "Solid: Carbon\n\nLiquid: Oxygen\nGas: Carbon",
+        "judge": {
+            "content": "14",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 114,
+                "completion_tokens": 1,
+                "total_tokens": 115
+            }
+        },
+        "judge_raw": "14",
+        "score": 14
+    },
+    {
+        "instruction": "Convert 3 kilometers to meters.",
+        "input": "",
+        "output": "3 kilometers is 3000 meters.",
+        "model_response": "3 kilometers is 3000 meters.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 89,
+                "completion_tokens": 1,
+                "total_tokens": 90
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Convert the sentence to use an indefinite pronoun.",
+        "input": "Someone left a note.",
+        "output": "A note was left by someone.",
+        "model_response": "Someone left a note.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Provide a synonym for 'excited'.",
+        "input": "",
+        "output": "A synonym for 'excited' is 'thrilled'.",
+        "model_response": "A synonym for 'excited' is 'excited'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Generate a sentence that follows the pattern: \"Never have I ever _____ without _____\"",
+        "input": "",
+        "output": "Never have I ever traveled without a map.",
+        "model_response": "Never have I ever _____ without _____.",
+        "judge": {
+            "content": "30",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "30",
+        "score": 30
+    },
+    {
+        "instruction": "Pick out the adjective from the following list.",
+        "input": "run, tall, quickly",
+        "output": "The correct adjective from the list is 'tall.'",
+        "model_response": "The adjective from the list is 'quick'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Convert 1000 grams to kilograms.",
+        "input": "",
+        "output": "1000 grams is equal to 1 kilogram.",
+        "model_response": "1000 grams is 1000 kilograms.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 93,
+                "completion_tokens": 1,
+                "total_tokens": 94
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'deep'?",
+        "input": "",
+        "output": "The opposite of 'deep' is 'shallow'.",
+        "model_response": "The opposite of 'deep' is 'light'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 96,
+                "completion_tokens": 1,
+                "total_tokens": 97
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Categorize the given list of animals.",
+        "input": "Shark, Dolphin, Trout",
+        "output": "Fish: Shark, Trout\nMammals: Dolphin",
+        "model_response": "Animals: Shark, Dolphin, Trout",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 108,
+                "completion_tokens": 1,
+                "total_tokens": 109
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Translate 'library' into Spanish.",
+        "input": "",
+        "output": "The Spanish word for 'library' is 'biblioteca'.",
+        "model_response": "The Spanish translation of 'library' is 'la libro'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 97,
+                "completion_tokens": 1,
+                "total_tokens": 98
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Define the term 'hyperbole'.",
+        "input": "",
+        "output": "Hyperbole is a figure of speech that involves an exaggeration of ideas for the sake of emphasis.",
+        "model_response": "Hyperbole is a term used to describe a statement that is exaggerated in order to make it more dramatic or dramatic in tone.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 117,
+                "completion_tokens": 1,
+                "total_tokens": 118
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Translate 'Hello' into Russian.",
+        "input": "",
+        "output": "Привет (Privet)",
+        "model_response": "The Russian translation of 'Hello' is 'Поддержить.'",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 92,
+                "completion_tokens": 1,
+                "total_tokens": 93
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Define the term 'kinetic energy'.",
+        "input": "",
+        "output": "Kinetic energy is the energy that an object possesses due to its motion.",
+        "model_response": "Kinetic energy is the amount of force that can be applied to an object by a force of 10 kilograms.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 112,
+                "completion_tokens": 1,
+                "total_tokens": 113
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'hot'?",
+        "input": "",
+        "output": "The opposite of 'hot' is 'cold'.",
+        "model_response": "The opposite of 'hot' is 'cold'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Convert 5 miles to kilometers.",
+        "input": "",
+        "output": "5 miles is approximately 8.05 kilometers.",
+        "model_response": "5 miles is 5000 meters.",
+        "judge": {
+            "content": "20",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 91,
+                "completion_tokens": 1,
+                "total_tokens": 92
+            }
+        },
+        "judge_raw": "20",
+        "score": 20
+    },
+    {
+        "instruction": "What is the chemical formula for magnesium sulfate?",
+        "input": "",
+        "output": "The chemical formula for magnesium sulfate is MgSO4.",
+        "model_response": "The chemical formula for magnesium sulfate is MgSO4.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 97,
+                "completion_tokens": 1,
+                "total_tokens": 98
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Rewrite the following sentence to replace any cliché phrases.",
+        "input": "It's a piece of cake",
+        "output": "It's very easy.",
+        "model_response": ".\n\n\nIt's a piece of cake.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "List five different types of vegetables.",
+        "input": "",
+        "output": "1. Carrot\n2. Broccoli\n3. Cucumber\n4. Tomato\n5. Spinach",
+        "model_response": "5 different types of vegetables.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 102,
+                "completion_tokens": 1,
+                "total_tokens": 103
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Convert 7 kilometers to meters.",
+        "input": "",
+        "output": "7 kilometers is 7000 meters.",
+        "model_response": "7 kilometers is approximately 7.5 miles.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 91,
+                "completion_tokens": 1,
+                "total_tokens": 92
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'heavy'?",
+        "input": "",
+        "output": "The opposite of 'heavy' is 'light'.",
+        "model_response": "The opposite of 'heavy' is 'light'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "What is the past tense of 'sing'?",
+        "input": "",
+        "output": "The past tense of 'sing' is 'sang.'",
+        "model_response": "The past tense of 'sing' is 'sang'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "What is the molecular formula for carbon dioxide?",
+        "input": "",
+        "output": "The molecular formula for carbon dioxide is CO2.",
+        "model_response": "The molecular formula for carbon dioxide is CO2.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Convert this sentence to passive voice",
+        "input": "The gardener watered the plants.",
+        "output": "The plants were watered by the gardener.",
+        "model_response": "The plants were watered.",
+        "judge": {
+            "content": "70",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "70",
+        "score": 70
+    },
+    {
+        "instruction": "What is the past tense of 'throw'?",
+        "input": "",
+        "output": "The past tense of 'throw' is 'threw'.",
+        "model_response": "The past tense of 'throw' is 'throw'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Explain what a sonnet is.",
+        "input": "",
+        "output": "A sonnet is a 14-line poem with a specific rhyme scheme and meter, often written in iambic pentameter.",
+        "model_response": "A sonnet is a poem composed of a sonnet and a stanza.",
+        "judge": {
+            "content": "10",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 114,
+                "completion_tokens": 1,
+                "total_tokens": 115
+            }
+        },
+        "judge_raw": "10",
+        "score": 10
+    },
+    {
+        "instruction": "Generate a sentence using the word 'innovative'.",
+        "input": "",
+        "output": "The company is known for its innovative products.",
+        "model_response": "The new technology is innovative.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 91,
+                "completion_tokens": 1,
+                "total_tokens": 92
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Provide the plural form of 'cactus'.",
+        "input": "",
+        "output": "The plural form of 'cactus' is 'cacti'.",
+        "model_response": "The plural form of 'cactus' is 'cacti'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Translate the phrase 'Where is the bathroom?' into German.",
+        "input": "",
+        "output": "The German translation of 'Where is the bathroom?' is 'Wo ist die Toilette?'",
+        "model_response": "The German translation of 'Where is the bathroom?' is 'Wie zu bei?'",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 113,
+                "completion_tokens": 1,
+                "total_tokens": 114
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Generate a past-tense verb that describes a person laughing.",
+        "input": "",
+        "output": "Laughed.",
+        "model_response": "The past-tense verb 'laugh' describes a person laughing.",
+        "judge": {
+            "content": "30",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "30",
+        "score": 30
+    },
+    {
+        "instruction": "Generate a sentence using the word 'transient.'",
+        "input": "",
+        "output": "The transient nature of her visit left a lasting impression.",
+        "model_response": "She was in a transient state for a few days.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Generate a sentence using the word 'optimistic'.",
+        "input": "",
+        "output": "He remained optimistic despite the challenges he faced.",
+        "model_response": "She is optimistic about the future.",
+        "judge": {
+            "content": "95",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 92,
+                "completion_tokens": 1,
+                "total_tokens": 93
+            }
+        },
+        "judge_raw": "95",
+        "score": 95
+    },
+    {
+        "instruction": "Re-word this sentence using an indirect question.",
+        "input": "What time is the meeting?",
+        "output": "Could you tell me what time the meeting is?",
+        "model_response": "The meeting is at 8:30.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Categorize the following sentence as a statement, a question, or an exclamation.",
+        "input": "What a beautiful day!",
+        "output": "Exclamation.",
+        "model_response": "A statement, a question, or an exclamation.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 106,
+                "completion_tokens": 1,
+                "total_tokens": 107
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'rich'?",
+        "input": "",
+        "output": "The opposite of 'rich' is 'poor'.",
+        "model_response": "The opposite of 'rich' is 'poor'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Find a synonym for the given verb.",
+        "input": "Begin",
+        "output": "Commence",
+        "model_response": "Begin\n\n### Input:\nBegin\n\n\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin\n\n### Input:\n\nBegin",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 243,
+                "completion_tokens": 1,
+                "total_tokens": 244
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Edit the given text to ensure all plural nouns are spelled correctly.",
+        "input": "The birds sings beautiful songs.",
+        "output": "The birds sing beautiful songs.",
+        "model_response": "The birds sing beautiful songs.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Transform the following sentence into a question using \"could.\"",
+        "input": "You can help me tomorrow.",
+        "output": "Could you help me tomorrow?",
+        "model_response": "You can help me tomorrow.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Classify the following items: bicycle, rose, tiger.",
+        "input": "",
+        "output": "Vehicles: Bicycle\nPlants: Rose\nAnimals: Tiger",
+        "model_response": "Bicycle: Rose\nTiger: Tiger",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Define the term 'irony'.",
+        "input": "",
+        "output": "Irony is a figure of speech in which words are used in such a way that their intended meaning is different from the actual meaning of the words.",
+        "model_response": "The term 'irony' is a synonym for 'sadness'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 118,
+                "completion_tokens": 1,
+                "total_tokens": 119
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Translate 'Welcome' into German.",
+        "input": "",
+        "output": "The German translation of 'Welcome' is 'Willkommen'.",
+        "model_response": "The German translation of 'Welcome' is 'Wie' (Wie).",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Explain the primary function of the human heart.",
+        "input": "",
+        "output": "The primary function of the human heart is to pump blood throughout the body, delivering oxygen and nutrients to tissues and removing carbon dioxide and other wastes.",
+        "model_response": "The primary function of the human heart is to pump blood to the brain and to supply oxygen to the body.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 126,
+                "completion_tokens": 1,
+                "total_tokens": 127
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Reword the following sentence to the future tense.",
+        "input": "He is reading a novel inspired by his grandmother.",
+        "output": "He will be reading a novel inspired by his grandmother.",
+        "model_response": "He is reading a novel inspired by his grandmother.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 110,
+                "completion_tokens": 1,
+                "total_tokens": 111
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Convert the given sentence into active voice.",
+        "input": "The law was passed by the government.",
+        "output": "The government passed the law.",
+        "model_response": "The law was passed by the government.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Create a sentence using the word 'inevitable'.",
+        "input": "",
+        "output": "The confrontation was inevitable given the circumstances.",
+        "model_response": "The inevitable result of the actions of the human race is that we will all be extinct.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Categorize the following sentence as either factual or opinion-based.",
+        "input": "Chocolate is the best dessert.",
+        "output": "Opinion-based.",
+        "model_response": "The best dessert is chocolate.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is an antonym of 'old'?",
+        "input": "",
+        "output": "young.",
+        "model_response": "An antonym of 'old' is 'new'.",
+        "judge": {
+            "content": "60",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 89,
+                "completion_tokens": 1,
+                "total_tokens": 90
+            }
+        },
+        "judge_raw": "60",
+        "score": 60
+    },
+    {
+        "instruction": "Provide a synonym for 'hardworking'.",
+        "input": "",
+        "output": "A synonym for 'hardworking' is 'diligent'.",
+        "model_response": "A synonym for 'hardworking' is 'smart'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the boiling point of sulfur in Celsius?",
+        "input": "",
+        "output": "The boiling point of sulfur is 444.6 degrees Celsius.",
+        "model_response": "The boiling point of sulfur is -196.5 degrees Celsius.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 102,
+                "completion_tokens": 1,
+                "total_tokens": 103
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the plural form of 'child'?",
+        "input": "",
+        "output": "The plural form of 'child' is 'children'.",
+        "model_response": "The plural form of 'child' is 'children'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "What is an antonym of 'complicated'?",
+        "input": "",
+        "output": "An antonym of 'complicated' is 'simple'.",
+        "model_response": "An antonym of 'complicated' is 'simple'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Name three forms of water.",
+        "input": "",
+        "output": "The three forms of water are solid (ice), liquid (water), and gas (steam).",
+        "model_response": "Three forms of water are rain, snow, and water.",
+        "judge": {
+            "content": "40",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 104,
+                "completion_tokens": 1,
+                "total_tokens": 105
+            }
+        },
+        "judge_raw": "40",
+        "score": 40
+    },
+    {
+        "instruction": "Rewrite this sentence as a question.",
+        "input": "The dog chased the cat.",
+        "output": "Did the dog chase the cat?",
+        "model_response": "The cat chased the dog.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Split the following sentence into two declarative sentences: 'The movie was long but interesting.'",
+        "input": "",
+        "output": "The movie was long. It was interesting.",
+        "model_response": "and 'The movie was short but boring.'\n\n\nThe movie was long but interesting.",
+        "judge": {
+            "content": "10",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 110,
+                "completion_tokens": 1,
+                "total_tokens": 111
+            }
+        },
+        "judge_raw": "10",
+        "score": 10
+    },
+    {
+        "instruction": "Classify the following substances as acid, base, or neutral.",
+        "input": "Lemon juice, Soap, Water",
+        "output": "Acid: Lemon juice\nBase: Soap\nNeutral: Water",
+        "model_response": "Acid\nBase\nNeutral",
+        "judge": {
+            "content": "30",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 112,
+                "completion_tokens": 1,
+                "total_tokens": 113
+            }
+        },
+        "judge_raw": "30",
+        "score": 30
+    },
+    {
+        "instruction": "What is a synonym of 'sad'?",
+        "input": "",
+        "output": "A synonym for 'sad' is 'unhappy'.",
+        "model_response": "A synonym for 'sad' is 'determined'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Correct any spelling mistakes in the given sentence.",
+        "input": "I prefer homemade cookies to store boaght.",
+        "output": "I prefer homemade cookies to store bought.",
+        "model_response": "I prefer homemade cookies to store boaght.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 106,
+                "completion_tokens": 1,
+                "total_tokens": 107
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Generate a sentence using the word 'transient'.",
+        "input": "",
+        "output": "His stay in the city was transient, lasting only a couple of days.",
+        "model_response": "She was in a transient state for a few days.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 102,
+                "completion_tokens": 1,
+                "total_tokens": 103
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Translate 'I am lost' into Italian.",
+        "input": "",
+        "output": "The Italian translation of 'I am lost' is 'Mi sono perso' (if male) or 'Mi sono persa' (if female).",
+        "model_response": "Il più più?",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 110,
+                "completion_tokens": 1,
+                "total_tokens": 111
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Classify this text as a technical document or a narrative.",
+        "input": "This manual provides instructions for installing the software.",
+        "output": "Technical document",
+        "model_response": "This manual provides instructions for installing the software.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Sort the following list in descending order.",
+        "input": "10, 2, 25, 16, 7",
+        "output": "25, 16, 10, 7, 2.",
+        "model_response": ", 3.\n\n\nThe list of 10 is in descending order.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 118,
+                "completion_tokens": 1,
+                "total_tokens": 119
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Translate 'Can I have some water?' into French.",
+        "input": "",
+        "output": "Puis-je avoir de l'eau?",
+        "model_response": "The French translation of 'Can I have some water?' is 'Can I have a glass of water?'",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 106,
+                "completion_tokens": 1,
+                "total_tokens": 107
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Create a simile with the word 'as cold as'.",
+        "input": "",
+        "output": "Her hands were as cold as ice.",
+        "model_response": "The simile is as cold as ice.",
+        "judge": {
+            "content": "40",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 93,
+                "completion_tokens": 1,
+                "total_tokens": 94
+            }
+        },
+        "judge_raw": "40",
+        "score": 40
+    },
+    {
+        "instruction": "Classify the following words by their grammatical categories: swim, beautiful, quickly",
+        "input": "",
+        "output": "Swim: Verb\nBeautiful: Adjective\nQuickly: Adverb",
+        "model_response": ", quickly.\n\n### Input:\nSwim\nBeautiful\nFastly\n\nSwim",
+        "judge": {
+            "content": "16",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 111,
+                "completion_tokens": 1,
+                "total_tokens": 112
+            }
+        },
+        "judge_raw": "16",
+        "score": 16
+    },
+    {
+        "instruction": "Calculate the density of an object with a mass of 15 grams and a volume of 5 cubic centimeters.",
+        "input": "",
+        "output": "The density of the object is 3 grams per cubic centimeter.",
+        "model_response": "The density of an object with a mass of 15 grams and a volume of 5 cubic centimeters is 15 grams/cm3.",
+        "judge": {
+            "content": "40",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 128,
+                "completion_tokens": 1,
+                "total_tokens": 129
+            }
+        },
+        "judge_raw": "40",
+        "score": 40
+    },
+    {
+        "instruction": "What is the abbreviation for 'Master of Business Administration'?",
+        "input": "",
+        "output": "The abbreviation for 'Master of Business Administration' is MBA.",
+        "model_response": "The abbreviation for 'Master of Business Administration' is MBA.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 102,
+                "completion_tokens": 1,
+                "total_tokens": 103
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Convert the following number from Roman numerals: IX.",
+        "input": "",
+        "output": "The number IX in Roman numerals is 9.",
+        "model_response": "5 to decimal: 9.5.\n\n\n9.5 is the Roman equivalent of 9.\n\n### Input:\n9.5\n\n\n9.5 is the Roman equivalent of 9.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 124,
+                "completion_tokens": 1,
+                "total_tokens": 125
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'horizontal'?",
+        "input": "",
+        "output": "The opposite of 'horizontal' is 'vertical'.",
+        "model_response": "The opposite of 'horizontal' is 'vertical'.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 95,
+                "completion_tokens": 1,
+                "total_tokens": 96
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Translate 'Where can I buy tickets?' into Italian.",
+        "input": "",
+        "output": "The Italian translation for 'Where can I buy tickets?' is 'Dove posso comprare i biglietti?'",
+        "model_response": "The Italian translation of 'Where can I buy tickets?' is 'Il fatto è l'altro?'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 122,
+                "completion_tokens": 1,
+                "total_tokens": 123
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Rewrite the following sentence to replace any clichés.",
+        "input": "He was as cool as a cucumber.",
+        "output": "He remained very calm.",
+        "model_response": "He was as cool as a cucumber.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Identify the main verb in the sentence.",
+        "input": "The dog barked loudly.",
+        "output": "The main verb in the sentence is 'barked'.",
+        "model_response": "The main verb in the sentence is 'bark.'",
+        "judge": {
+            "content": "70",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 105,
+                "completion_tokens": 1,
+                "total_tokens": 106
+            }
+        },
+        "judge_raw": "70",
+        "score": 70
+    },
+    {
+        "instruction": "Generate a sentence using the word 'elucidate'.",
+        "input": "",
+        "output": "The professor attempted to elucidate the complex topic for his students.",
+        "model_response": "She was elated by the sight of the train.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 100,
+                "completion_tokens": 1,
+                "total_tokens": 101
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Correct the sentence.",
+        "input": "Me and my friend went to the store.",
+        "output": "My friend and I went to the store.",
+        "model_response": "The friend went to the store.",
+        "judge": {
+            "content": "20",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "20",
+        "score": 20
+    },
+    {
+        "instruction": "What is the formula for calculating work done?",
+        "input": "",
+        "output": "The formula for calculating work done is work = force × distance.",
+        "model_response": "The formula for calculating work done is W = (1 + (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 337,
+                "completion_tokens": 1,
+                "total_tokens": 338
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the chemical formula for ammonium nitrate?",
+        "input": "",
+        "output": "The chemical formula for ammonium nitrate is NH4NO3.",
+        "model_response": "The chemical formula for ammonium nitrate is NH3.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 97,
+                "completion_tokens": 1,
+                "total_tokens": 98
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the molecular formula for water?",
+        "input": "",
+        "output": "The molecular formula for water is H2O.",
+        "model_response": "The molecular formula for water is H2O.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 94,
+                "completion_tokens": 1,
+                "total_tokens": 95
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "Rewrite the given sentence to describe the same thing in a positive way.",
+        "input": "The food was not good.",
+        "output": "The food could use some improvement.",
+        "model_response": "The food was delicious.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the opposite of 'lazy'?",
+        "input": "",
+        "output": "The opposite of 'lazy' is 'diligent'.",
+        "model_response": "The opposite of 'lazy' is 'attentive'.",
+        "judge": {
+            "content": "60",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 102,
+                "completion_tokens": 1,
+                "total_tokens": 103
+            }
+        },
+        "judge_raw": "60",
+        "score": 60
+    },
+    {
+        "instruction": "Name three essential vitamins for human health.",
+        "input": "",
+        "output": "1. Vitamin A\n2. Vitamin C\n3. Vitamin D",
+        "model_response": "1. Vitamin B12\n2. Vitamin C\n3. Vitamin E",
+        "judge": {
+            "content": "60",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 103,
+                "completion_tokens": 1,
+                "total_tokens": 104
+            }
+        },
+        "judge_raw": "60",
+        "score": 60
+    },
+    {
+        "instruction": "Define the term 'simile'.",
+        "input": "",
+        "output": "A simile is a figure of speech that directly compares two different things, often introduced with the words 'like' or 'as'.",
+        "model_response": "A simile is a metaphor that simulates the actions or thoughts of someone else.",
+        "judge": {
+            "content": "10",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 115,
+                "completion_tokens": 1,
+                "total_tokens": 116
+            }
+        },
+        "judge_raw": "10",
+        "score": 10
+    },
+    {
+        "instruction": "What is the boiling point of chlorine in Celsius?",
+        "input": "",
+        "output": "The boiling point of chlorine is -34 degrees Celsius.",
+        "model_response": "The boiling point of chlorine is -196 degrees Celsius.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Translate 'My name is' into French.",
+        "input": "",
+        "output": "The French translation of 'My name is' is 'Je m'appelle'.",
+        "model_response": "The French translation of 'My name is' is 'Monsieur'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 106,
+                "completion_tokens": 1,
+                "total_tokens": 107
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Convert 200 centimeters to meters.",
+        "input": "",
+        "output": "200 centimeters is 2 meters.",
+        "model_response": "200 centimeters is 0.2 meters.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 89,
+                "completion_tokens": 1,
+                "total_tokens": 90
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the chemical symbol for zinc?",
+        "input": "",
+        "output": "Zn.",
+        "model_response": "The chemical symbol for zinc is Zn.",
+        "judge": {
+            "content": "100",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 84,
+                "completion_tokens": 1,
+                "total_tokens": 85
+            }
+        },
+        "judge_raw": "100",
+        "score": 100
+    },
+    {
+        "instruction": "What is the formula for calculating force?",
+        "input": "",
+        "output": "The formula for calculating force is Force = mass x acceleration.",
+        "model_response": "The formula for calculating force is (mv2 + mv1)/2.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 101,
+                "completion_tokens": 1,
+                "total_tokens": 102
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Generate a sentence using the word 'innovative'.",
+        "input": "",
+        "output": "The company's innovative approach set it apart from its competitors.",
+        "model_response": "The new technology is innovative.",
+        "judge": {
+            "content": "85",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 94,
+                "completion_tokens": 1,
+                "total_tokens": 95
+            }
+        },
+        "judge_raw": "85",
+        "score": 85
+    },
+    {
+        "instruction": "Generate a sentence using the word 'generous'.",
+        "input": "",
+        "output": "He is very generous and always helps those in need.",
+        "model_response": "She is very generous.",
+        "judge": {
+            "content": "70",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 92,
+                "completion_tokens": 1,
+                "total_tokens": 93
+            }
+        },
+        "judge_raw": "70",
+        "score": 70
+    },
+    {
+        "instruction": "What is an antonym of 'sharp'?",
+        "input": "",
+        "output": "An antonym of 'sharp' is 'dull'.",
+        "model_response": "An antonym of 'sharp' is 'soft'.",
+        "judge": {
+            "content": "50",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 99,
+                "completion_tokens": 1,
+                "total_tokens": 100
+            }
+        },
+        "judge_raw": "50",
+        "score": 50
+    },
+    {
+        "instruction": "Describe the basic structure of a neuron.",
+        "input": "",
+        "output": "A neuron consists of three main parts: the cell body, which contains the nucleus; dendrites, which receive signals from other neurons; and an axon, which transmits signals to other neurons, muscles, or glands.",
+        "model_response": "The basic structure of a neuron is a synapse.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 127,
+                "completion_tokens": 1,
+                "total_tokens": 128
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Translate 'see you later' into Spanish.",
+        "input": "",
+        "output": "Hasta luego",
+        "model_response": "Está la vida está la vida.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 86,
+                "completion_tokens": 1,
+                "total_tokens": 87
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What are the first 10 elements of the Fibonacci sequence?",
+        "input": "",
+        "output": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34.",
+        "model_response": "The first 10 elements of the Fibonacci sequence are: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 145,
+                "completion_tokens": 1,
+                "total_tokens": 146
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is an antonym of 'transparent'?",
+        "input": "",
+        "output": "An antonym of 'transparent' is 'opaque'.",
+        "model_response": "An antonym of 'transparent' is 'illuminated'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 104,
+                "completion_tokens": 1,
+                "total_tokens": 105
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "What is the past tense of 'think'?",
+        "input": "",
+        "output": "The past tense of 'think' is 'thought'.",
+        "model_response": "The past tense of 'think' is 'think'.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 98,
+                "completion_tokens": 1,
+                "total_tokens": 99
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Classify each sentence as either declarative, interrogative, imperative, or exclamatory.",
+        "input": "Please open the door.",
+        "output": "The classification of the sentence 'Please open the door.' is imperative.",
+        "model_response": "Please open the door.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 112,
+                "completion_tokens": 1,
+                "total_tokens": 113
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Rewrite the sentence to use a negative adverb.",
+        "input": "She always remembers to call.",
+        "output": "She never forgets to call.",
+        "model_response": "She always remembers to call.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 97,
+                "completion_tokens": 1,
+                "total_tokens": 98
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    },
+    {
+        "instruction": "Convert 50 miles per hour to kilometers per hour.",
+        "input": "",
+        "output": "50 miles per hour is approximately 80.47 kilometers per hour.",
+        "model_response": "50 miles per hour is approximately 3.5 kilometers per hour.",
+        "judge": {
+            "content": "0",
+            "finish_reason": "stop",
+            "model": "deepseek-flash",
+            "usage": {
+                "prompt_tokens": 105,
+                "completion_tokens": 1,
+                "total_tokens": 106
+            }
+        },
+        "judge_raw": "0",
+        "score": 0
+    }
+]

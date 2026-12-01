@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Model weights and checkpoints (too large for Git)
+*.pth
+*.safetensors
+*.ckpt*
+gpt2/
+
+# macOS / IDE
+.DS_Store
+.idea/
+*.iml
